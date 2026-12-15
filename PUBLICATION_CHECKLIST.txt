@@ -1,0 +1,10 @@
+PUBLICATION CHECKLIST
+
+[ ] Confirm email and phone are intended to be public.
+[ ] Create public repository: HafizMohammadSunasara.github.io
+[ ] Upload the contents of this folder to repository root.
+[ ] Enable GitHub Pages from main / root.
+[ ] Open website on phone and desktop after deployment.
+[ ] Test every project link and resume download.
+
+WebMobi360 internship intentionally omitted as requested.
